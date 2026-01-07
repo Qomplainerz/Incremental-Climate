@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Incremental Climate - Reforestration</title>
+        <link rel="stylesheet" href="IncrementalClimate.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Incremental Climate</h1>
+            <p>Reforestration to Counter Global Warming</p>
+        </header>
+
+        <main>
+            <section aria-labelledby="actions-heading">
+                <h2 id="actions-heading">Actions</h2>
+
+                <button id="plant-tree-button">
+                    Plant Tree
+                </button>
+
+                <p>
+                    Trees planted:
+                    <strong><span id="tree-count">0</span></strong>
+                </p>
+            </section>
+
+            <section aria-labelledby="climate-heading">
+                <h2 id="climate-heading">Climate Status</h2>
+
+                <p>
+                    Global temperature change:
+                    <strong>
+                        <span id="temperature-delta">+1.50</span> °C
+                    </strong>
+                </p>
+
+                <p id="climate-state">
+                    Climate is warming
+                </p>
+            </section>
+
+            <section aria-labelledby="environment-heading">
+                <h2 id="environment-heading">Environment</h2>
+
+                <ul>
+                    <li>
+                        CO₂ emissions per second:
+                        <span id="co2-emissions">0</span>
+                    </li>
+                    <li>
+                        CO₂ absorbtion per second:
+                        <span id="co2-absorbtion">0</span>
+                    </li>
+                    <li>
+                        Net CO₂ balance:
+                        <span id="co2-balance">+10</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="statistics-heading">
+                <h2 id="statistics-heading">Statistics</h2>
+
+                <ul>
+                    <li>
+                        Seconds elapsed:
+                        <span id="seconds-elapsed">0</span>
+                    </li>
+                    <li>
+                        Total CO₂ absorbed:
+                        <span id="total-co2-absorbed">0</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>
+                Simulation model - values are simplified and illustrative.
+                &copy; 2026 by AdeptusCode
+            </p>
+        </footer>
+
+        <script src="IncrementalClimate.js"></script>
+    </body>
+</html>

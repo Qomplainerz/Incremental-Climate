@@ -1,0 +1,166 @@
+/* =========================
+    Global Reset & Base
+    ========================= */
+
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+/* =========================
+    Header & Footer
+    ========================= */
+
+header
+{
+    background-color: #1f2933;
+    color: #ffffff;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+header h1
+{
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+header p
+{
+    font-size: 1rem;
+    opacity: 0.85;
+}
+
+footer
+{
+    background-color: #1f2933;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+}
+
+/* =========================
+    Main Layout
+    ========================= */
+
+main
+{
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+/* =========================
+    Sections
+    ========================= */
+
+section
+{
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+section h2
+{
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 0.25rem;
+}
+
+/* =========================
+    Actions
+    ========================= */
+
+#plant-tree-button
+{
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #2f855a;
+    color: #ffffff;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+#plant-tree-button:hover
+{
+    background-color: #276749;
+}
+
+#plant-tree-button:active
+{
+    transform: scale(0.98);
+}
+
+/* =========================
+    Text & Lists
+    ========================= */
+
+p
+{
+    margin-bottom: 0.5rem;
+}
+
+ul
+{
+    list-style: none;
+}
+
+li
+{
+    margin-bottom: 0.4rem;
+}
+
+/* =========================
+    Climate State Indicators
+    ========================= */
+
+#climate-state
+{
+    font-weight: bold;
+    margin-top: 0.75rem;
+}
+
+/* Vorbereitete Statusklassen */
+
+.climate-warming
+{
+    color: #b91c1c;
+}
+
+.climate-stable
+{
+    color: #92400e;
+}
+
+.climate-cooling
+{
+    color: #065f46;
+}
+
+/* =========================
+    Numeric Emphasis
+    ========================= */
+
+strong span
+{
+    font-size: 1.1rem;
+}
